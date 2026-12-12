@@ -10,5 +10,8 @@ class Solution:
                     return False
             else:
                 stack.append(ch)
-        return not stack
+        if stack:
+            return False
+        else:
+            return True
     
